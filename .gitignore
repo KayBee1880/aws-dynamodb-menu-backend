@@ -1,0 +1,11 @@
+# AWS credentials and config
+.aws/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+.vscode/
